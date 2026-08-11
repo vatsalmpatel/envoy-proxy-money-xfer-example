@@ -1,0 +1,30 @@
+:root { font-family: system-ui, sans-serif; color: #1a1a2e; }
+body { margin: 0; background: #f4f5f7; }
+#app { max-width: 720px; margin: 2rem auto; padding: 0 1rem; }
+
+header { display: flex; align-items: baseline; justify-content: space-between; }
+h1 { margin: 0; }
+.served { font-size: .8rem; color: #888; font-family: monospace; }
+
+.accounts { display: grid; grid-template-columns: repeat(3, 1fr); gap: .75rem; margin: 1.5rem 0; }
+.card { text-align: left; padding: 1rem; border: 1px solid #ddd; border-radius: 10px;
+        background: #fff; cursor: pointer; }
+.card:hover { border-color: #4a6cf7; }
+.owner { font-weight: 600; }
+.type { font-size: .7rem; color: #888; letter-spacing: .05em; }
+.balance { margin-top: .5rem; font-size: 1.2rem; font-variant-numeric: tabular-nums; }
+
+.transfer { background: #fff; border: 1px solid #ddd; border-radius: 10px; padding: 1rem 1.25rem; }
+.transfer h2 { margin-top: 0; font-size: 1rem; }
+.row { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
+select, input, button { padding: .5rem; border: 1px solid #ccc; border-radius: 6px; font: inherit; }
+#send { background: #4a6cf7; color: #fff; border: none; cursor: pointer; }
+.msg { margin: .75rem 0 0; font-size: .9rem; color: #c0392b; }
+
+.txns { list-style: none; padding: 0; }
+.txns li { display: grid; grid-template-columns: 70px 100px 1fr auto; gap: .5rem;
+           padding: .5rem 0; border-bottom: 1px solid #eee; font-size: .9rem; }
+.tag { font-size: .7rem; font-weight: 600; }
+.debit .tag { color: #c0392b; }
+.credit .tag { color: #27ae60; }
+.when { color: #999; }
